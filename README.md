@@ -507,6 +507,7 @@ Topic C: Prevent Privacy Vulnerabilities
 ## Tools
 * [Secure Password Generator](https://passwordsgenerator.net/) - passwordsgenerator.net
 * [Shannon](https://github.com/KeygraphHQ/shannon) - github.com | AI pentester for web applications and APIs
+* [Soloknuckle](https://github.com/z99wE/soloknuckle) - github.com | Zero-config local production-hygiene gate for AI coding agents and CI (secrets/forbidden patterns, risky-command guard, lint/typecheck/test gates, MCP server)
 
 
 ## Articles
